@@ -11,5 +11,7 @@ El repositorio cuenta con dos scripts principales:
 ## Objetivo
 Centralizar la información de la librería y permitir consultas que faciliten la toma de decisiones, como control de stock, ventas por sucursal y rendimiento de vendedores.
 
+El repositorio incluye un backup completo de la base de datos para su restauración.
+
 ## Autor
 Ariana Sampedro
